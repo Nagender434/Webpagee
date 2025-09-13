@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Finance Manager</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .dashboard-card {
+            background-color: #1a1a2e;
+            color: #e0e0e0;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 24px;
+            transition: transform 0.2s ease-in-out;
+        }
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+        }
+        .alert-card {
+            background-color: #ff4500;
+            color: white;
+            padding: 16px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-100 min-h-screen flex flex-col items-center p-4 md:p-8">
+
+    <div class="container mx-auto max-w-7xl w-full">
+
+        <!-- Header -->
+        <header class="text-center my-8 md:my-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-100 mb-2">Student Finance Manager</h1>
+            <p class="text-gray-400 text-lg"></p>
+        </header>
+
+        <!-- Main Dashboard Grid -->
+        <main class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+            <!-- Predictive Spending Analysis Card -->
+            <div class="lg:col-span-2 dashboard-card">
+                <h2 class="text-2xl font-semibold mb-4">Predictive Spending Analysis</h2>
+                <div class="h-64 bg-gray-800 rounded-lg flex items-center justify-center text-gray-400 text-center">
+                    <!-- Placeholder for a future chart/graph -->
+                    <img src="role_of_financial_manager.webp" alt="Finance Chart" class="h-full object-contain">
+                </div>
+            </div>
+
+            <!-- Budget Alerts Card -->
+            <div class="dashboard-card">
+                <h2 class="text-2xl font-semibold mb-4">Budget Alerts & Insights</h2>
+                <div class="flex flex-col space-y-4">
+                    <div class="alert-card">
+                        <p class="font-bold">🚨 Alert: You've spent 80% of your food budget for the month.</p>
+                    </div>
+                    <div class="alert-card bg-orange-500">
+                        <p class="font-bold">⚠️ Insight: Your weekly spending on coffee has increased by 15%.</p>
+                    </div>
+                    <div class="p-4 bg-gray-800 rounded-lg text-gray-400">
+                        <p>No new alerts. Keep up the great work!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expense Categorization Card -->
+            <div class="dashboard-card">
+                <h2 class="text-2xl font-semibold mb-4">Automated Expense Categorization</h2>
+                <ul class="space-y-3">
+                    <li class="flex justify-between items-center bg-gray-800 p-3 rounded-lg">
+                        <span>🛒 Groceries</span>
+                        <span class="text-orange-400">-₹100/-</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-800 p-3 rounded-lg">
+                        <span>☕ Cafe</span>
+                        <span class="text-orange-400">-₹200/-</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-800 p-3 rounded-lg">
+                        <span>🎓 Tuition</span>
+                        <span class="text-orange-400">-₹2,500/-</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-800 p-3 rounded-lg">
+                        <span>📚 Books</span>
+                        <span class="text-orange-400">-₹100-200/-</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Goal Tracking Card -->
+            <div class="dashboard-card lg:col-span-2">
+                <h2 class="text-2xl font-semibold mb-4">Goal Tracking</h2>
+                <div class="space-y-4">
+                    <!-- Goal 1 -->
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-medium">Vacation Fund: ₹500 / ₹1,200</span>
+                            <span class="text-sm text-gray-400">42% Complete</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5">
+                            <div class="bg-green-500 h-2.5 rounded-full" style="width: 42%"></div>
+                        </div>
+                    </div>
+                    <!-- Goal 2 -->
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-medium">New Laptop: ₹200 / ₹1,500</span>
+                            <span class="text-sm text-gray-400">13% Complete</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5">
+                            <div class="bg-green-500 h-2.5 rounded-full" style="width: 13%"></div>
+                        </div>
+                    </div>
+                    <!-- Goal 3 -->
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-lg font-medium">College Fund: ₹500 / ₹1,200</span>
+                            <span class="text-sm text-gray-400">30% Complete</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5">
+                            <div class="bg-green-500 h-2.5 rounded-full" style="width: 30%"></div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </main><br>
+        <p>FOR MORE INFORMATION YOU CAN CONTACT BY CLICKING BELOW BUTTON</p><br>
+        <p><button class="bg-blue-500 text-white px-4 py-2 rounded-lg">contact</button></p>
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 mt-12 mb-4 text-sm">
+            © 2024 Student Finance Manager. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
